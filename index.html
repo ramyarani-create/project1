@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="font-family: 'Times New Roman', Times, serif;text-align: center;background-color: blueviolet;padding-top:  40px;">
+    <h1 style="color:black;">COUNTERS</h1>
+    <button onclick="inc()" style="padding: 10px 20px;margin: 5px;font: size 18px;background-color: darkgoldenrod;color: rgb(0, 255, 26);border:none;border-radius: 5%;">+</button>
+    <button onclick="dec()" style="padding:10px  20px;margin:5px;font: size 18px;background-color:blue;color:white;border: none;border-radius: 5%;">-</button>
+    <button onclick="reset()" style="padding:10px  20px;margin:5px;font: size 18px;background-color :rgb(255, 0, 200);color:rgb(144, 48, 48);border: none;border-radius: 5%;">Reset</button>
+
+    <p id="value"
+    style="font-size: larger;
+    margin-top: 20px;
+    background: white;
+    width:120px;
+    margin: auto;
+    padding:10px;
+    border:2px solid;
+    border-radius: 8px;">0</p>
+
+    <script>
+        let count=0;
+        function render(){
+            document.getElementById("value").innerHTML=count;
+        }
+        function inc(){
+            count++;
+            render();
+        }
+        function dec(){
+            count--;
+            render();
+        }
+        function reset(){
+            count=0;
+            render();
+        }
+    </script>
+</body>
+</html>
